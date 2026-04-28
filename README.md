@@ -11,7 +11,9 @@ Writing software has gotten dramatically faster, but deciding what to build — 
 The painful part isn't the writing. It's the **loss of the thread**: by the time a feature lands in a ticket, it's hard to tell which user asked for it, why it was prioritized, or which OKR it moves. Lumen is one workspace where raw feedback flows in and dev-ready tickets — with original user quotes attached — come out the other end.
 
 ---
-
+## Video 
+[![Demo](./assets/LumenAI.jpeg)](https://youtu.be/XYkTkJLtuyY)
+---
 ## What It Does
 
 Lumen is an AI-native product discovery app. A PM signs in, sets up their product once, creates a project and sprint, then walks through one continuous flow:
