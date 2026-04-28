@@ -1,0 +1,41 @@
+id,source_type,user_id_ref,text,sentiment,severity,rating
+AR-001,app_review,U41,"Love the concept but the grocery list is broken. It duplicates ingredients constantly and I end up buying way too much. 2 stars until fixed.",negative,high,2
+AR-002,app_review,U42,"Best meal planning app I've found. The recipe variety is great and the weekly plan view is intuitive. Would love Instacart integration though.",positive,medium,4
+AR-003,app_review,U43,"Deleted after one week. The vegetarian options are pathetically few. As a vegetarian this app just doesn't serve me.",negative,high,1
+AR-004,app_review,U44,"The macro tracking is a game changer for my fitness goals. Wish I could customize my target macros more precisely but overall excellent.",positive,medium,4
+AR-005,app_review,U45,"Crashes on iPhone 13 every time I open the grocery list screen. Reported it, no fix in 3 weeks. Unacceptable.",negative,high,1
+AR-006,app_review,U46,"Really enjoying it! The recipe suggestions actually match my taste preferences over time. Personalization is working well for me.",positive,low,5
+AR-007,app_review,U47,"Can't set a food budget. This is the first thing I need and it's just not there. How is this not a basic feature?",negative,medium,2
+AR-008,app_review,U48,"Lovely UI and the onboarding is smooth. The cooking instructions are clear enough even for a beginner like me.",positive,low,5
+AR-009,app_review,U49,"Portion scaling doesn't work. Recipes still show 4-serving amounts even when I select 2 servings. Very frustrating.",negative,high,2
+AR-010,app_review,U50,"I wish the app had a pantry tracker. I hate buying things I already have at home. Would make it so much more useful.",negative,medium,3
+AR-011,app_review,U51,"The nutritional info is inaccurate on several recipes I've checked. Not good enough for anyone with medical dietary needs.",negative,high,2
+AR-012,app_review,U52,"Solid app. Saves me about 2 hours a week on meal planning. The grocery list export is super handy.",positive,low,4
+AR-013,app_review,U53,"I manage my elderly mother's diet and need to filter by sodium AND texture AND glycemic index simultaneously. This app can only handle one filter at a time. Useless for my needs.",negative,high,1
+AR-014,app_review,U54,"The recipe photos are often stock images. When you make the dish it looks nothing like the picture. Please use real photos.",negative,low,3
+AR-015,app_review,U55,"Net carb tracking needed desperately. Total carbs means nothing to keto dieters. Please add this.",negative,high,2
+AR-016,app_review,U56,"Great for beginners. Recipes are simple and instructions are clear. Finally an app that doesn't assume I'm a chef.",positive,low,5
+AR-017,app_review,U57,"Offline grocery list please! I lose connection in my grocery store basement and can't see my list. Happened three times now.",negative,high,2
+AR-018,app_review,U58,"The app keeps suggesting recipes I've already made recently. The variety algorithm needs a lot of work.",negative,medium,2
+AR-019,app_review,U59,"I've been looking for an app that supports Mediterranean diet specifically and this comes closest. Would love a proper dietary pattern mode though.",positive,medium,4
+AR-020,app_review,U60,"Recipe search is bad. Very basic keyword matching, no filters for cook time, difficulty, or cuisine. Please improve.",negative,medium,2
+AR-021,app_review,U61,"Would give 5 stars if there was a family sharing feature. My partner and I both use it separately but can't sync our plans.",negative,medium,3
+AR-022,app_review,U62,"Prep time estimates are a lie. Nothing takes as long as stated. '15 min prep' consistently means 35+ minutes in practice.",negative,medium,2
+AR-023,app_review,U63,"Love that it generates a full weekly plan automatically. Saves me from decision fatigue every single week.",positive,low,5
+AR-024,app_review,U64,"The app is slow. Takes 6-7 seconds to load a recipe page. On a modern phone this should be instant.",negative,high,2
+AR-025,app_review,U65,"I want to be able to input what's in my fridge and get recipes from that. Instead it only goes the other way around.",negative,medium,3
+AR-026,app_review,U66,"Good core features but really needs MyFitnessPal sync. I use both apps and the double entry is killing me.",negative,medium,3
+AR-027,app_review,U67,"Multiple allergen filtering is not supported. I have gluten and dairy allergies and can only filter one at a time. This is a safety issue.",negative,high,1
+AR-028,app_review,U68,"The batch cooking recipes are excellent. Saves me so much time on Sundays. Keep adding more of these.",positive,low,5
+AR-029,app_review,U69,"App lost all my saved recipes after an update. Zero response from support after 2 weeks. Switching apps.",negative,high,1
+AR-030,app_review,U70,"Needs a 'use up ingredients' mode. I hate food waste and this app actually makes it worse by ignoring what I already have.",negative,medium,2
+AR-031,app_review,U71,"Dark mode please. Simple request. The white background at night is blinding.",negative,low,3
+AR-032,app_review,U72,"Recipe instructions assume too much prior knowledge. I didn't know what 'blanch' meant and there was no explanation. Beginner-friendly text is needed.",negative,medium,2
+AR-033,app_review,U73,"The personalization actually works! After two weeks it stopped suggesting things I'd rejected. Impressive.",positive,low,5
+AR-034,app_review,U74,"Budget tracking would make this a 5-star app. Right now I have no idea what my planned meals will cost until I'm at checkout.",negative,medium,3
+AR-035,app_review,U75,"As a keto dieter this app is close but no net carb tracking makes it a dealbreaker. Will come back if that's added.",negative,high,2
+AR-036,app_review,U76,"The sharing feature is completely missing. I want to share meal plans with my meal prep group but there's no way to do it.",negative,medium,2
+AR-037,app_review,U77,"I cook for 1 and every recipe is for 4. The scaling button exists but doesn't actually change ingredient amounts. Bug.",negative,high,2
+AR-038,app_review,U78,"Really solid app. Does what it says. The meal calendar is easy to use and the grocery list is organized well.",positive,low,4
+AR-039,app_review,U79,"The recipe library needs more culturally diverse options. Everything is very Western. I want to plan South Asian meals and the selection is tiny.",negative,medium,3
+AR-040,app_review,U80,"Finally an app that helps with meal prep specifically — not just recipes. The batch cooking guidance is what sets this apart.",positive,low,5

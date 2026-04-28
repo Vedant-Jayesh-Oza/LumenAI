@@ -1,0 +1,249 @@
+[
+  {
+    "id": "376ce11b-633d-444b-acf9-4373da896868",
+    "feature_id": "00000000-0000-0000-0000-000000000004",
+    "title": "Set up database schema for meal planning",
+    "description": "Create initial relational schema and migration(s) for meal planning: tables for users (reference only), dietary_preferences, pantry_items, meal_plans, meal_plan_items, and recipe_cache (to persist external recipe/nutrition snapshots for reproducibility). Include indexes, FKs, and enums for meal types (breakfast/lunch/dinner) and dietary flags (vegan, vegetarian, gluten_free, etc.). Seed minimal fixture data for QA.",
+    "acceptance_criteria": [
+      "Given the migration is applied to a clean database, When I list tables, Then tables exist: dietary_preferences, pantry_items, meal_plans, meal_plan_items, recipe_cache",
+      "Given a user id 1 exists, When I insert a dietary_preferences row for user 1 with vegan=true, Then the row is persisted and constrained to user_id=1 (FK enforced)",
+      "Given a meal_plan is inserted, When I insert 7 meal_plan_items linked to it with unique day numbers 1..7 and meal_type dinner, Then the DB enforces FK integrity and unique (plan_id, day, meal_type)",
+      "Given I query indexes, When I EXPLAIN a lookup by user_id on pantry_items and meal_plans, Then the query uses an index on user_id",
+      "Given seed SQL is run, When I SELECT from recipe_cache, Then at least one example record with a valid JSON payload is returned"
+    ],
+    "size": "L",
+    "size_reasoning": "Multiple new tables + FKs + enums + indexes + seed fixtures across one migration set = 1-2 days for design, implementation, and verification.",
+    "dependencies": [],
+    "risk_flag": null,
+    "sprint_group": "sprint_1",
+    "order_index": 1
+  },
+  {
+    "id": "9787377e-12f5-4d97-83d2-4a413fdf81a5",
+    "feature_id": "00000000-0000-0000-0000-000000000004",
+    "title": "Configure external API clients for OpenAI and Spoonacular",
+    "description": "Add environment configuration, secrets loading, and HTTP client wrappers for OpenAI (for recipe ideation) and Spoonacular (for nutrition/price data). Include healthcheck utilities and rate-limit/backoff primitives. Do not call these from any endpoint yet.",
+    "acceptance_criteria": [
+      "Given valid OPENAI_API_KEY and SPOONACULAR_API_KEY are set, When I run the healthcheck script, Then both services return HTTP 200 within 3 seconds",
+      "Given invalid keys are set, When I run the healthcheck script, Then I receive a non-200 with a clear error message logged indicating which provider failed",
+      "Given the app starts, When I inspect logs, Then no secrets are logged and clients are initialized lazily without network calls",
+      "Given concurrent 10 healthcheck calls, When I execute them, Then rate-limiter caps outbound QPS to configured value and retries with exponential backoff on 429"
+    ],
+    "size": "S",
+    "size_reasoning": "Add config, env var parsing, HTTP client wrappers, simple healthcheck and backoff logic = 2-4 hours.",
+    "dependencies": [],
+    "risk_flag": "External API integration and credentials management",
+    "sprint_group": "sprint_1",
+    "order_index": 2
+  },
+  {
+    "id": "36463d9e-0e49-4979-818e-235342682c52",
+    "feature_id": "00000000-0000-0000-0000-000000000004",
+    "title": "Implement nutritional and pricing data service via Spoonacular",
+    "description": "Build a NutritionService that fetches nutrition, allergens, and price-per-serving for a recipe or ingredient list from Spoonacular. Map API responses to internal schema, normalize units, and cache results into recipe_cache table.",
+    "acceptance_criteria": [
+      "Given a known Spoonacular recipe id, When I call NutritionService.getByRecipeId(id), Then I receive calories, macros, allergen flags, and price_per_serving in normalized units",
+      "Given an ingredient list JSON, When I call NutritionService.getByIngredients(list), Then I receive aggregate nutrition and price estimates with units in grams/ml and USD",
+      "Given a first-time call to a recipe id, When I call twice, Then the second call hits the local recipe_cache (verified by a debug flag) and does not make a network request",
+      "Given Spoonacular returns 429, When I call the service, Then it retries with backoff up to N attempts and returns a clear error if exhausted"
+    ],
+    "size": "M",
+    "size_reasoning": "External API integration + response mapping + unit normalization + DB caching layer = 4-8 hours.",
+    "dependencies": [
+      "9787377e-12f5-4d97-83d2-4a413fdf81a5"
+    ],
+    "risk_flag": "External API variability and response schema mapping",
+    "sprint_group": "sprint_1",
+    "order_index": 3
+  },
+  {
+    "id": "45ce8717-c0e5-4a5d-9f41-ae05c94d4898",
+    "feature_id": "00000000-0000-0000-0000-000000000004",
+    "title": "Implement meal plan generator orchestrator interface (stub)",
+    "description": "Define the MealPlanGenerator interface that accepts user preferences, budget, and pantry; returns a 7-day plan with recipe references. Implement a stubbed version producing deterministic placeholder meals and wiring for dependency injection and metrics timing hooks. No external calls yet.",
+    "acceptance_criteria": [
+      "Given input preferences and a budget, When I call MealPlanGenerator.generate(input), Then I receive a 7-day structure with 1 dinner per day and placeholder recipe ids",
+      "Given a pantry list, When I pass it to the generator, Then the response echoes pantry-aware metadata fields (e.g., used_pantry_count) even if stubbed",
+      "Given metrics are enabled, When I run a generation, Then a timing metric with label meal_plan_generate_ms is emitted"
+    ],
+    "size": "M",
+    "size_reasoning": "Define interface + stub implementation + DI and metrics hooks + tests = 4-8 hours.",
+    "dependencies": [
+      "376ce11b-633d-444b-acf9-4373da896868",
+      "9787377e-12f5-4d97-83d2-4a413fdf81a5"
+    ],
+    "risk_flag": null,
+    "sprint_group": "sprint_1",
+    "order_index": 4
+  },
+  {
+    "id": "ddc65615-4d5f-43d9-b167-94d6b987d50b",
+    "feature_id": "00000000-0000-0000-0000-000000000004",
+    "title": "Implement dietary restriction filter module",
+    "description": "Create a DietaryFilter that enforces user dietary restrictions (vegan, vegetarian, gluten-free, nut-free, etc.). Integrate with NutritionService for allergen/nutrition tags and expose a pure function filter(candidates, restrictions) that removes incompatible recipes with 100% compliance.",
+    "acceptance_criteria": [
+      "Given a list of candidate recipes including gluten-containing items and a restriction gluten_free=true, When I run the filter, Then all recipes with gluten are excluded (0 false positives allowed)",
+      "Given vegan=true, When I run the filter, Then all animal-derived ingredient recipes are excluded",
+      "Given no restrictions, When I run the filter, Then the output list equals the input list (order preserved)",
+      "Given NutritionService errors for one candidate, When I run the filter, Then that candidate is excluded and the error is logged without aborting the entire filter"
+    ],
+    "size": "M",
+    "size_reasoning": "Business rules + integration with NutritionService + unit tests across multiple restriction types = 4-8 hours.",
+    "dependencies": [
+      "36463d9e-0e49-4979-818e-235342682c52",
+      "45ce8717-c0e5-4a5d-9f41-ae05c94d4898"
+    ],
+    "risk_flag": null,
+    "sprint_group": "sprint_2",
+    "order_index": 1
+  },
+  {
+    "id": "7953092c-57f0-41b5-86b4-cfba76698123",
+    "feature_id": "00000000-0000-0000-0000-000000000004",
+    "title": "Implement budget evaluator and optimizer module",
+    "description": "Create a BudgetOptimizer that estimates total weekly cost of a candidate plan using NutritionService pricing and adjusts selections to meet the weekly budget within \u00b110%. Implement a greedy or local-search strategy and expose evaluateAndAdjust(plan, budget).",
+    "acceptance_criteria": [
+      "Given a candidate plan with known per-meal prices and a budget B, When I run evaluateAndAdjust, Then the returned plan total is within \u00b110% of B (measured to two decimal places)",
+      "Given an impossible budget (below minimum feasible), When I run evaluateAndAdjust, Then the function returns a clear error code impossible_budget without hanging",
+      "Given price data is missing for one recipe, When I run evaluateAndAdjust, Then the optimizer replaces that recipe with a priced alternative or excludes it and still attempts to meet the budget"
+    ],
+    "size": "L",
+    "size_reasoning": "Algorithm selection + integration with NutritionService + handling edge cases (missing data, infeasible budgets) + tests = 1-2 days.",
+    "dependencies": [
+      "36463d9e-0e49-4979-818e-235342682c52",
+      "45ce8717-c0e5-4a5d-9f41-ae05c94d4898"
+    ],
+    "risk_flag": "External data accuracy affects compliance; algorithm tuning uncertainty",
+    "sprint_group": "sprint_2",
+    "order_index": 2
+  },
+  {
+    "id": "9869775c-1641-4fec-b560-38e5b3decca2",
+    "feature_id": "00000000-0000-0000-0000-000000000004",
+    "title": "Implement pantry-aware ingredient utilization module",
+    "description": "Create a PantryUtilization module that scores or filters recipes based on overlap with the user\u2019s pantry_items to reduce new purchases. Expose adjustForPantry(candidates, pantry) returning a re-ranked list favoring higher overlap and tracking required shopping list items.",
+    "acceptance_criteria": [
+      "Given a pantry containing chicken and rice, When I run adjustForPantry on candidates, Then recipes using chicken and rice are ranked above those that do not",
+      "Given a candidate that requires 100% new ingredients, When I run adjustForPantry, Then it receives the lowest score and a shopping_list includes all required items",
+      "Given an empty pantry, When I run adjustForPantry, Then the order of candidates is unchanged and shopping_list equals all required ingredients"
+    ],
+    "size": "M",
+    "size_reasoning": "Scoring function + ingredient normalization/matching + tests = 4-8 hours.",
+    "dependencies": [
+      "376ce11b-633d-444b-acf9-4373da896868",
+      "36463d9e-0e49-4979-818e-235342682c52"
+    ],
+    "risk_flag": null,
+    "sprint_group": "sprint_2",
+    "order_index": 3
+  },
+  {
+    "id": "4f9c4cb3-e204-48cb-9884-7817ec9c41fc",
+    "feature_id": "00000000-0000-0000-0000-000000000004",
+    "title": "Implement POST /meal-plans endpoint to generate and persist weekly plan",
+    "description": "Create POST /meal-plans API that accepts dietary restrictions, weekly budget, and pantry snapshot; orchestrates DietaryFilter, PantryUtilization, BudgetOptimizer, and calls OpenAI for recipe ideation as needed; persists results to DB; and returns a 7-day plan. Include timeout control targeting <5s end-to-end under normal conditions.",
+    "acceptance_criteria": [
+      "Given a valid request body with budget and restrictions, When I POST to /meal-plans, Then I receive HTTP 200 with a JSON payload containing 7 days each with at least one meal entry and a total_cost field",
+      "Given the same input sent twice, When I POST twice within 1 minute, Then the endpoint either reuses cached recipe/nutrition data or regenerates within 5 seconds (measured by API response time)",
+      "Given vegan=true and gluten_free=true, When I POST, Then the response contains 0 meals with animal products or gluten (validated by NutritionService data)",
+      "Given a weekly budget of $100, When I POST, Then total_cost is between $90.00 and $110.00 inclusive",
+      "Given OpenAI or Spoonacular returns 429 or 5xx, When I POST, Then the API returns HTTP 503 with error code upstream_unavailable and no partial plan is persisted"
+    ],
+    "size": "XL",
+    "size_reasoning": "New endpoint + input validation + orchestration of three modules + external API calls + DB writes + timeout and error handling = 2-5 days.",
+    "dependencies": [
+      "376ce11b-633d-444b-acf9-4373da896868",
+      "45ce8717-c0e5-4a5d-9f41-ae05c94d4898",
+      "ddc65615-4d5f-43d9-b167-94d6b987d50b",
+      "7953092c-57f0-41b5-86b4-cfba76698123",
+      "9869775c-1641-4fec-b560-38e5b3decca2"
+    ],
+    "risk_flag": "Multiple external API dependencies and strict performance SLA (<5s)",
+    "sprint_group": "sprint_2",
+    "order_index": 4
+  },
+  {
+    "id": "6854de2d-90ff-4e40-bf77-d8e9305cb7e1",
+    "feature_id": "00000000-0000-0000-0000-000000000004",
+    "title": "Build Meal Planner frontend page and generation flow",
+    "description": "Create a Meal Planner page with a form for dietary restrictions (checkboxes), weekly budget input, pantry editor (simple list add/remove), and a Generate Plan button that calls POST /meal-plans. Display the returned 7-day plan with per-day meals, total cost, and compliance badges (budget met, restrictions met). Show loading state and error banners.",
+    "acceptance_criteria": [
+      "Given I open the Meal Planner page, When I enter a budget, select restrictions, edit pantry, and click Generate, Then a request is sent to /meal-plans and a 7-day plan renders on success",
+      "Given the API returns within 5 seconds, When I trigger generation, Then the UI shows a spinner during the request and renders results without page reload",
+      "Given the API returns error upstream_unavailable, When I trigger generation, Then the UI shows a retryable error banner and no stale plan is shown",
+      "Given a successful plan, When it displays, Then the page shows total weekly cost and a badge indicating Budget within \u00b110% and Restriction compliance 100%"
+    ],
+    "size": "L",
+    "size_reasoning": "New page + form + pantry editor + API integration + results layout + error/loading states = 1-2 days.",
+    "dependencies": [
+      "4f9c4cb3-e204-48cb-9884-7817ec9c41fc"
+    ],
+    "risk_flag": null,
+    "sprint_group": "sprint_2",
+    "order_index": 5
+  },
+  {
+    "id": "9a125c8c-3c19-409f-ac73-57ab04de2fb2",
+    "feature_id": "00000000-0000-0000-0000-000000000004",
+    "title": "Add caching, parallelization, and timeouts for external calls to meet SLA",
+    "description": "Introduce request-level orchestration improvements: parallelize independent external calls, add in-memory or Redis caching for NutritionService and recipe ideation results, and enforce per-call timeouts with fallbacks. Expose config to tune concurrency. Include metrics for cache hit rate and P95 latency.",
+    "acceptance_criteria": [
+      "Given repeated identical requests for nutrition by recipe id, When I execute them, Then at least the second call is served from cache (verified by metrics cache_hit_rate > 50% in test)",
+      "Given a plan generation request, When independent external calls are needed, Then they are executed in parallel (verified by aggregated duration < sum of individual mock durations)",
+      "Given an external call exceeds its timeout, When generating a plan, Then the call is cancelled and a fallback path is used or an error is bubbled with HTTP 503 (no hung requests)",
+      "Given 20 plan generations, When I measure server logs, Then the P95 end-to-end time is under 5 seconds with mocked external latency of 200ms per provider"
+    ],
+    "size": "M",
+    "size_reasoning": "Introduce caching layer + promise orchestration + timeouts + metrics = 4-8 hours.",
+    "dependencies": [
+      "9787377e-12f5-4d97-83d2-4a413fdf81a5",
+      "36463d9e-0e49-4979-818e-235342682c52",
+      "4f9c4cb3-e204-48cb-9884-7817ec9c41fc"
+    ],
+    "risk_flag": "External API behavior and performance tuning uncertainty",
+    "sprint_group": "sprint_3",
+    "order_index": 1
+  },
+  {
+    "id": "88fb49da-0b14-4a0c-8745-8116ff08680c",
+    "feature_id": "00000000-0000-0000-0000-000000000004",
+    "title": "Implement GET /meal-plans/:id/export endpoint (CSV and PDF)",
+    "description": "Add an export endpoint that generates CSV and PDF representations of a stored meal plan, including day, meal, ingredients, and total cost. Use a server-side PDF library and stream the response. Include content-disposition headers for download.",
+    "acceptance_criteria": [
+      "Given an existing meal plan id, When I GET /meal-plans/{id}/export?format=csv, Then I receive HTTP 200 with text/csv content and a Content-Disposition attachment filename including the id",
+      "Given an existing meal plan id, When I GET /meal-plans/{id}/export?format=pdf, Then I receive HTTP 200 with application/pdf content and a multi-page PDF with 7 sections",
+      "Given an invalid id, When I call the endpoint, Then I receive HTTP 404 with error code plan_not_found",
+      "Given an unsupported format, When I call the endpoint, Then I receive HTTP 400 with error code invalid_format"
+    ],
+    "size": "M",
+    "size_reasoning": "New endpoint + data fetch/join + CSV serialization + PDF rendering + headers and tests = 4-8 hours.",
+    "dependencies": [
+      "376ce11b-633d-444b-acf9-4373da896868",
+      "4f9c4cb3-e204-48cb-9884-7817ec9c41fc"
+    ],
+    "risk_flag": "PDF generation library choice and rendering variability",
+    "sprint_group": "sprint_3",
+    "order_index": 2
+  },
+  {
+    "id": "7dc0c629-fee7-4921-a3a1-c2c1f55ce3eb",
+    "feature_id": "00000000-0000-0000-0000-000000000004",
+    "title": "Add export buttons and download handling on Meal Planner page",
+    "description": "Add buttons to export the currently viewed plan as CSV or PDF. Wire to GET /meal-plans/:id/export with proper query param and trigger file download. Disable buttons when no plan is loaded.",
+    "acceptance_criteria": [
+      "Given a plan is displayed, When I click Export CSV, Then the browser downloads a .csv file with the plan id in the filename",
+      "Given a plan is displayed, When I click Export PDF, Then the browser downloads a .pdf file with the plan id in the filename",
+      "Given no plan is loaded, When I view the page, Then the export buttons are disabled and not clickable",
+      "Given the API returns 404 for export, When I click Export, Then an error toast is shown and no file is downloaded"
+    ],
+    "size": "S",
+    "size_reasoning": "UI controls + API call + download handling + disabled state and error handling = 2-4 hours.",
+    "dependencies": [
+      "6854de2d-90ff-4e40-bf77-d8e9305cb7e1",
+      "88fb49da-0b14-4a0c-8745-8116ff08680c"
+    ],
+    "risk_flag": null,
+    "sprint_group": "sprint_3",
+    "order_index": 3
+  }
+]

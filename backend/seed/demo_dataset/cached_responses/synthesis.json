@@ -1,0 +1,299 @@
+{
+  "themes": [
+    {
+      "id": "f0b31003-55d7-484b-bfce-711162e14eef",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Cluster 4",
+      "description": null,
+      "signal_ids": [
+        "6a7b9f42-3ca7-4ae6-ab10-71b66487a7c4",
+        "f9fb3b3a-a3f0-4eaa-b334-7ec6f38ed96a",
+        "87f87351-6528-4c57-ab58-8ed9d26da775",
+        "708387b4-47af-4aee-aa1f-60765ae42360",
+        "26fd4905-b92c-46f6-a2cd-52930a59e870",
+        "a56054e2-999a-44a9-846c-aca32b85012c",
+        "82ec7d6f-082b-4cf5-9345-41dfcbe64a54",
+        "998b2ac6-973b-486e-b018-c156c0fbc6ff",
+        "8923eaa4-82a2-4c09-8731-0b239ff69c42",
+        "84301d7f-4a37-4261-a05f-2063195b1e6f",
+        "49fa3650-e3aa-44b2-9691-ecfeef17dd08",
+        "64200cca-40f3-4e88-8937-8085cff74929",
+        "0bded5db-acdc-4985-b2a0-f0cf5294874d"
+      ],
+      "frequency": 13,
+      "severity_score": 1.3076923076923077
+    },
+    {
+      "id": "5526e2e8-fca2-4138-911e-f749542260b7",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Cluster 1",
+      "description": null,
+      "signal_ids": [
+        "a83d28c9-29b4-49e9-85d8-877b6a8ed6eb",
+        "3dac4bf4-e3af-412e-98c7-273fa560f24e",
+        "00c326b6-b76f-4009-8692-a0a179d26477",
+        "61ca92d6-7e58-414b-8b0a-bbd2c46413b7",
+        "f673a558-c1cd-4dd1-9093-6d85f3843393",
+        "071c5be3-6910-4248-a7dc-fa66d022444e",
+        "a091ac5d-a8df-47b6-8768-702bfaba2824",
+        "50a57ccc-1347-437a-bdc6-7487b7d65c26",
+        "19bc13df-e00b-49b9-8470-2ae6d28bd8b0"
+      ],
+      "frequency": 9,
+      "severity_score": 1.0
+    },
+    {
+      "id": "8bab8e43-db7c-4532-9ac1-d88e01d84aa6",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Cluster 0",
+      "description": null,
+      "signal_ids": [
+        "11c12716-3a25-479b-a5a1-0565ed00e1b8",
+        "3de0e411-21c6-4b02-8db6-a7b416bb5c28",
+        "df898387-5524-4a1b-a825-c7d6774fe87f",
+        "57254b1b-f6ee-4c24-8d60-6b5aa7c3a688",
+        "fa8f1407-a8b5-4bf5-9413-1aeb725b5b9c",
+        "fd8d91b5-79a2-448b-9985-2264c334e0b7",
+        "12ba3426-a84a-45c5-89d8-03f0bc45fd32"
+      ],
+      "frequency": 7,
+      "severity_score": 2.2857142857142856
+    },
+    {
+      "id": "7a3a7de6-ff86-4348-b081-8828e9241e40",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Cluster 5",
+      "description": null,
+      "signal_ids": [
+        "0423a038-ce80-4ca5-ad46-17643540085d",
+        "188f039f-f812-4fc6-91e6-20d78ac899f7",
+        "63b1b6d6-a5bd-46f0-87f5-0185beb30cf9",
+        "c6c4c615-5539-426c-983a-1212350ae291",
+        "621690d0-e87e-4734-933f-990770483587",
+        "ec780a85-2347-4753-bbf1-7cfb1b113dc7",
+        "36436dff-e4db-4ab0-b43b-5d7030f9e88a"
+      ],
+      "frequency": 7,
+      "severity_score": 1.0
+    },
+    {
+      "id": "f514fbd1-8bcf-41eb-8c85-5f53d1d500cb",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Cluster 3",
+      "description": null,
+      "signal_ids": [
+        "3228fbd5-3df2-4d84-ab24-201895733bcc",
+        "467f9d38-f919-4030-9650-6a479af44455",
+        "aafc084e-fc7f-4d87-983e-f30f6d05807e",
+        "99987932-7507-4f65-8b19-c14ba47dc7df",
+        "02aa8946-30df-4ed2-ad0f-97b243065c88",
+        "ace8da2f-062d-4e36-a834-95c633baa927",
+        "0778d2d8-b4f3-44e3-8833-207fab58455d"
+      ],
+      "frequency": 7,
+      "severity_score": 1.1428571428571428
+    },
+    {
+      "id": "7c257ab8-66b5-451e-a9bb-fbbb57ef1eff",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Interviews probe pantry-first meal planning",
+      "description": "Multiple users reference the 'pantry-first approach,' cooking 'for just two people,' and questions like 'What's your protein target?' indicating interview prompts rather than concrete product issues.",
+      "signal_ids": [
+        "87f87351-6528-4c57-ab58-8ed9d26da775",
+        "708387b4-47af-4aee-aa1f-60765ae42360",
+        "a83d28c9-29b4-49e9-85d8-877b6a8ed6eb",
+        "99987932-7507-4f65-8b19-c14ba47dc7df",
+        "02aa8946-30df-4ed2-ad0f-97b243065c88",
+        "36436dff-e4db-4ab0-b43b-5d7030f9e88a"
+      ],
+      "frequency": 6,
+      "severity_score": 1.0
+    },
+    {
+      "id": "a90c8f95-b7e0-42ba-bcc5-617abc13b39d",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Interview boilerplate clutters research transcripts",
+      "description": "Multiple signals are headers and polite closers like 'MealMate User Research \u2014 Interview Transcripts', 'Transcribed by Otter.ai', 'END OF TRANSCRIPTS', and 'thank you' lines, offering no actionable feedback.",
+      "signal_ids": [
+        "87f87351-6528-4c57-ab58-8ed9d26da775",
+        "708387b4-47af-4aee-aa1f-60765ae42360",
+        "a83d28c9-29b4-49e9-85d8-877b6a8ed6eb",
+        "99987932-7507-4f65-8b19-c14ba47dc7df",
+        "02aa8946-30df-4ed2-ad0f-97b243065c88",
+        "36436dff-e4db-4ab0-b43b-5d7030f9e88a"
+      ],
+      "frequency": 6,
+      "severity_score": 1.0
+    },
+    {
+      "id": "af6c6413-c881-4b7a-84a5-48963aed8dba",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Cluster 8",
+      "description": null,
+      "signal_ids": [
+        "33b822a9-94f5-4d96-b824-a012517ef155",
+        "c1c60a45-21d9-43fa-85e7-1035c4b298f5",
+        "550449e9-c3e7-4f20-a39d-e52e4388d233",
+        "35e29d9c-8285-4bc2-a78a-9b4b1901a2b9",
+        "91725cc3-93e4-451f-ae34-94ec081214f3"
+      ],
+      "frequency": 5,
+      "severity_score": 3.0
+    },
+    {
+      "id": "c36f3e85-6012-42c7-8735-252e05763703",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Tracking flows break for users",
+      "description": "Users state 'The tracking piece is broken,' call it a 'gap,' and describe the situation as 'stressful,' indicating a critical failure of the tracking feature.",
+      "signal_ids": [
+        "ec3b7f54-da72-4d2f-9c20-b0f073d8fa03",
+        "188f039f-f812-4fc6-91e6-20d78ac899f7",
+        "63b1b6d6-a5bd-46f0-87f5-0185beb30cf9",
+        "66d9a01d-ac35-4bdc-a47a-06a24a1fbf6d",
+        "26fd4905-b92c-46f6-a2cd-52930a59e870"
+      ],
+      "frequency": 5,
+      "severity_score": 1.6
+    },
+    {
+      "id": "38e2f759-33ac-4048-b131-801bd8772142",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Tracking workflow breaks and blocks usage",
+      "description": "Users explicitly state 'The tracking piece is broken,' with comments like 'That's a gap' and 'That sounds stressful,' suggesting tracking cannot be completed.",
+      "signal_ids": [
+        "ec3b7f54-da72-4d2f-9c20-b0f073d8fa03",
+        "188f039f-f812-4fc6-91e6-20d78ac899f7",
+        "63b1b6d6-a5bd-46f0-87f5-0185beb30cf9",
+        "66d9a01d-ac35-4bdc-a47a-06a24a1fbf6d",
+        "26fd4905-b92c-46f6-a2cd-52930a59e870"
+      ],
+      "frequency": 5,
+      "severity_score": 1.6
+    },
+    {
+      "id": "5c4465c3-4945-4640-93c6-10438428fadb",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Interviews surface gaps without specifics",
+      "description": "Signals such as 'Huh. That's a gap.' and 'That sounds stressful.' appear alongside generic interview wrap-ups, pointing to vague unmet needs without clear feature references.",
+      "signal_ids": [
+        "0423a038-ce80-4ca5-ad46-17643540085d",
+        "c6c4c615-5539-426c-983a-1212350ae291",
+        "621690d0-e87e-4734-933f-990770483587",
+        "ec780a85-2347-4753-bbf1-7cfb1b113dc7"
+      ],
+      "frequency": 4,
+      "severity_score": 1.0
+    },
+    {
+      "id": "acfbd212-06ea-4b88-bc66-c6523ec43efc",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Filler affirmations dominate signal content",
+      "description": "Many lines are generic acknowledgments like 'That's really helpful,' 'Right, yeah,' plus transcript boilerplate ('Transcribed by Otter.ai', 'END OF TRANSCRIPTS'), obscuring substantive feedback.",
+      "signal_ids": [
+        "0423a038-ce80-4ca5-ad46-17643540085d",
+        "c6c4c615-5539-426c-983a-1212350ae291",
+        "621690d0-e87e-4734-933f-990770483587",
+        "ec780a85-2347-4753-bbf1-7cfb1b113dc7"
+      ],
+      "frequency": 4,
+      "severity_score": 1.0
+    },
+    {
+      "id": "d3569956-d418-457c-b812-51ee5f2852f0",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Cluster 2",
+      "description": null,
+      "signal_ids": [
+        "ec3b7f54-da72-4d2f-9c20-b0f073d8fa03",
+        "66d9a01d-ac35-4bdc-a47a-06a24a1fbf6d"
+      ],
+      "frequency": 2,
+      "severity_score": 2.5
+    },
+    {
+      "id": "6da6063a-17fc-4b72-82a3-dc1e80d04a49",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Cluster 7",
+      "description": null,
+      "signal_ids": [
+        "5261021d-5eda-46dc-8c01-cb17e978a85b",
+        "ae96af92-90e7-40a8-8f15-acd763d30b88"
+      ],
+      "frequency": 2,
+      "severity_score": 3.0
+    },
+    {
+      "id": "16c4985b-373d-46f0-9c91-4f532948557d",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Cluster 6",
+      "description": null,
+      "signal_ids": [
+        "11f7b449-4312-4eee-bf10-ccdbbf25286b"
+      ],
+      "frequency": 1,
+      "severity_score": 2.0
+    }
+  ],
+  "personas": [
+    {
+      "id": "84069635-1fc7-4cf2-9962-b668d7ddfa5c",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Busy Parent Priya",
+      "goals": [
+        "Plan a week of meals in under 2 minutes",
+        "Stay within grocery budget",
+        "Keep variety so kids don\u2019t complain"
+      ],
+      "frustrations": [
+        "Decision fatigue at 5pm",
+        "Repetitive recipes",
+        "Wasted ingredients"
+      ],
+      "behaviors": [
+        "Logs in mostly Sunday evenings",
+        "Heavy mobile usage",
+        "Skims recipes \u2014 picks first viable hit"
+      ]
+    },
+    {
+      "id": "545c1263-62eb-49ee-a0e2-277029550966",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Macro-tracking Marco",
+      "goals": [
+        "Hit precise daily macro targets",
+        "Auto-import nutrition for custom recipes",
+        "Track adherence weekly"
+      ],
+      "frustrations": [
+        "Manual macro entry",
+        "Inaccurate database matches",
+        "Recipes missing protein/carb data"
+      ],
+      "behaviors": [
+        "Logs every meal daily",
+        "Edits recipes often",
+        "Cross-checks with MyFitnessPal"
+      ]
+    },
+    {
+      "id": "a8e2b960-ab9c-4e05-b9c9-1329da79e88f",
+      "sprint_id": "f153de31-167b-496c-bb15-3742fe1d337b",
+      "name": "Diet-restricted Dana",
+      "goals": [
+        "Filter out gluten/dairy reliably",
+        "Discover new compatible recipes",
+        "Trust the system to never suggest unsafe meals"
+      ],
+      "frustrations": [
+        "Allergens slip through filters",
+        "Limited recipe pool",
+        "Manual ingredient verification"
+      ],
+      "behaviors": [
+        "Reads ingredient lists thoroughly",
+        "Saves favorites aggressively",
+        "Reports incorrect tags"
+      ]
+    }
+  ]
+}

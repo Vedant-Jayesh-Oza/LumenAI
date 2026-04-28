@@ -1,0 +1,99 @@
+[
+  {
+    "ticket_id": "T-01",
+    "title": "Add substitution_scores table + migration",
+    "description": "Create the persistence layer for AI-generated meal substitution scores so downstream services can read precomputed similarity rather than calling the LLM on every render. Add an Alembic migration that introduces a `substitution_scores` table keyed by (recipe_id, candidate_recipe_id) with a numeric score, the model + prompt version that produced it, and a created_at timestamp. Index on `recipe_id` for fast lookup.",
+    "acceptance_criteria": [
+      "Given a fresh database, when migrations run, then a `substitution_scores` table exists with columns (id UUID PK, recipe_id UUID FK, candidate_recipe_id UUID FK, score NUMERIC(5,4), model_version TEXT, prompt_version TEXT, created_at TIMESTAMPTZ).",
+      "Given a duplicate (recipe_id, candidate_recipe_id) insert, when the migration's unique constraint fires, then the second insert raises an integrity error.",
+      "Given the migration has run, when `\\d+ substitution_scores` is executed in psql, then an index `idx_substitution_scores_recipe` is reported on `recipe_id`."
+    ],
+    "size": "S",
+    "size_reasoning": "Single migration file plus model definition. No business logic, no external dependency. ~2h once the schema is agreed.",
+    "dependencies": [],
+    "sprint_group": "sprint_1",
+    "order_index": 0,
+    "prd_context": "M-MealSwap (Section 6.M9). Persist the LLM's recipe-substitution scores keyed by (recipe_id, candidate_recipe_id) so the recommender can return cached suggestions in <100ms. Score range: 0.0–1.0, four decimal places. Recompute when the model version or prompt version changes.",
+    "source_quotes": [
+      {
+        "text": "Every time I swap an ingredient the app spins for like 4 seconds before showing me alternatives — by then I've already given up.",
+        "source": "Interview 07 — Priya, Tuesday cohort",
+        "signal_id": "f3a18d92-2c07-4a1d-9ac4-3a87a77f0001"
+      }
+    ]
+  },
+  {
+    "ticket_id": "T-02",
+    "title": "Implement SubstitutionScorer service with Claude prompt",
+    "description": "Add a `services/substitution.py` module exposing `score_substitution(recipe, candidate, ctx) -> float` that calls Claude Sonnet via the existing `services/claude.py` wrapper. The prompt should take the user's dietary constraints, the source recipe, and a candidate recipe and return a single float in [0.0, 1.0] using a tool_use schema (no free-text parsing). Persist the resulting score, the model_version, and the prompt_version into the table from T-01. Add a guard: if the score already exists for the (recipe, candidate, prompt_version) tuple, return the cached value without calling the LLM.",
+    "acceptance_criteria": [
+      "Given a recipe and a candidate that have never been scored, when `score_substitution` is called, then exactly one Claude API call is made and the score is persisted.",
+      "Given a recipe and a candidate that already have a row in `substitution_scores` for the current `prompt_version`, when `score_substitution` is called, then no LLM call is made and the cached score is returned.",
+      "Given Claude returns a value outside [0.0, 1.0], when the service receives the response, then it raises `InvalidScoreError` and does not persist a row."
+    ],
+    "size": "M",
+    "size_reasoning": "New service + prompt + tool_use schema + caching guard + 3 unit tests. Well-trodden pattern but enough surface area to be a half-day of work.",
+    "dependencies": ["T-01"],
+    "sprint_group": "sprint_1",
+    "order_index": 1,
+    "prd_context": "M-MealSwap (Section 6.M9). The scorer must be deterministic per (model_version, prompt_version). Use Claude Sonnet for quality; never call the LLM if a cached score exists. Tool-use schema must enforce a single `score: number` field — no free-text parsing.",
+    "source_quotes": [
+      {
+        "text": "I'm gluten-free AND my husband won't eat mushrooms — the suggestions need to know both, not just one.",
+        "source": "Interview 12 — Maya, dinner-party cohort",
+        "signal_id": "f3a18d92-2c07-4a1d-9ac4-3a87a77f0014"
+      },
+      {
+        "text": "It suggested zucchini noodles for a pasta swap which was perfect, but then the next time I opened the same recipe it gave a different answer. Felt random.",
+        "source": "Support Ticket #2871",
+        "signal_id": "f3a18d92-2c07-4a1d-9ac4-3a87a77f0023"
+      }
+    ]
+  },
+  {
+    "ticket_id": "T-03",
+    "title": "Expose POST /api/v1/recipes/{recipe_id}/substitutions endpoint",
+    "description": "Add a FastAPI route in `routers/recipes.py` that accepts a list of candidate recipe IDs, fans out to `SubstitutionScorer` (T-02) in parallel via `asyncio.gather`, and returns the candidates sorted by score descending. Cap the candidate list at 20 per request. Require auth via the existing `get_current_user` dependency. Return 404 if `recipe_id` is unknown.",
+    "acceptance_criteria": [
+      "Given a valid recipe and 5 candidate IDs, when POST is called with a valid bearer token, then the response is a 200 with an array of 5 objects ordered by `score` descending.",
+      "Given the request body contains 21 candidate IDs, when the endpoint is hit, then it returns 422 with the message `at most 20 candidates per request`.",
+      "Given the bearer token is missing, when the endpoint is hit, then the response is 401 (no LLM call is made)."
+    ],
+    "size": "M",
+    "size_reasoning": "Router + Pydantic request/response models + asyncio.gather fan-out + auth dependency + 4 integration tests. Builds entirely on T-02 — no new infrastructure.",
+    "dependencies": ["T-02"],
+    "sprint_group": "sprint_1",
+    "order_index": 2,
+    "prd_context": "Section 5 API contracts. The substitution endpoint is invoked from the recipe detail page when the user opens the \"Swap an ingredient\" drawer. p95 must be under 800ms for 5 candidates given a warm cache. All endpoints under `/api/v1` require Bearer auth.",
+    "source_quotes": [
+      {
+        "text": "If I tap 'swap' I expect at least 3 options ranked best-to-worst, not a random list.",
+        "source": "App Review — Android, 2-star",
+        "signal_id": "f3a18d92-2c07-4a1d-9ac4-3a87a77f0031"
+      }
+    ]
+  },
+  {
+    "ticket_id": "T-04",
+    "title": "Wire substitution drawer in RecipeDetail UI",
+    "description": "Update `frontend/app/(app)/recipes/[id]/RecipeDetail.tsx` so the existing \"Swap an ingredient\" drawer calls POST `/api/v1/recipes/{id}/substitutions` (T-03) instead of the current placeholder. Render the returned candidates as a sorted list with a confidence pill (Low <0.4, Medium 0.4–0.7, High >0.7). Show a skeleton loader while fetching. On error, show the existing `InlineMessage` component with tone=\"danger\".",
+    "acceptance_criteria": [
+      "Given a user opens the swap drawer, when the API responds with 5 candidates, then the list renders with confidence pills and is ordered by score descending.",
+      "Given the API takes >300ms to respond, when the user is waiting, then a skeleton loader is shown (no layout shift when results arrive).",
+      "Given the API returns 5xx, when the failure is received, then a danger-tone InlineMessage appears and a 'Retry' button is shown."
+    ],
+    "size": "S",
+    "size_reasoning": "Single component update + loading + error state. Reuses existing UI primitives. ~3h.",
+    "dependencies": ["T-03"],
+    "sprint_group": "sprint_1",
+    "order_index": 3,
+    "prd_context": "Section 8 UI Specs — RecipeDetail page. The swap drawer must use design tokens (no inline styles), reuse the shared `InlineMessage` and `Skeleton` primitives, and not introduce a new state library. Confidence pill colors follow the standard tag palette.",
+    "source_quotes": [
+      {
+        "text": "I love the ingredient swap feature — but it shows me 8 things and they all look equally weighted. Just tell me which one is best.",
+        "source": "NPS Response — Promoter, free-text",
+        "signal_id": "f3a18d92-2c07-4a1d-9ac4-3a87a77f0042"
+      }
+    ]
+  }
+]

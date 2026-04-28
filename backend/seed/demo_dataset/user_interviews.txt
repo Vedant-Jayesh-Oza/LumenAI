@@ -1,0 +1,353 @@
+MealMate User Research — Interview Transcripts
+Transcribed by Otter.ai
+Project: MealMate Discovery Sprint Q1
+Interviewer: Jamie L. (Product, MealMate)
+============================================================
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INTERVIEW 01
+Participant: Sarah M. | Working parent, suburban household
+Date: March 4, 2025 | Duration: 28:14
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+00:00:08 Jamie L.: Alright, I think we're recording now. Um, so Sarah, thanks so much for making time today. Like I said this is just a casual conversation, there are no right or wrong answers, we're just trying to understand how you think about meal planning. So um, to kick things off — can you just walk me through what a typical Sunday looks like when you're trying to plan the week?
+
+00:00:28 Sarah M.: Yeah, sure. Um... so it's kind of a disaster honestly. Like I'll sit down — usually after the kids are in bed — and I try to remember what we ate the week before so I'm not repeating things, and then I go check the fridge, and then I'm like googling recipes at the same time, and it's just... it's a lot of tabs open. It probably takes me close to an hour.
+
+00:00:51 Jamie L.: An hour, okay. And is that — is that every week or...?
+
+00:00:54 Sarah M.: Every week, yeah. And I still forget stuff. Like I'll make this whole plan and then get to Wednesday and realize I needed shallots or something and I just... I don't have them.
+
+00:01:06 Jamie L.: Right, right. So the grocery list piece is also part of that pain.
+
+00:01:10 Sarah M.: Totally, yeah. Like the planning and the shopping list are basically the same problem for me.
+
+00:01:15 Jamie L.: Got it. Have you — have you tried any apps? Like meal planning apps specifically?
+
+00:01:20 Sarah M.: I have, yeah. I tried two. Um, one was basically just a recipe browser, like there was no actual planning feature at all, which... I mean what's the point. And then the other one — it had a plan view which I liked — but the grocery list it generated was just... wrong. Like it had duplicates, it was adding things I already had at home, the quantities were off. I think I had like four cans of diced tomatoes on one list.
+
+00:01:47 Jamie L.: Oh no. [laughs]
+
+00:01:48 Sarah M.: Yeah. [laughs] So I deleted it after about a week.
+
+00:01:52 Jamie L.: Okay so the grocery list accuracy is a big one for you.
+
+00:01:55 Sarah M.: Huge. Like if I can't trust the list, the whole thing falls apart.
+
+00:02:00 Jamie L.: That makes sense. Um, what about — does nutrition come into it at all? Is that something you think about?
+
+00:02:06 Sarah M.: Uh, not really for me personally? But my husband is diabetic so I do need to be able to filter for low carb, low sugar stuff. And I haven't found an app that makes that easy. Like it's always buried in settings somewhere, or it's a premium feature, or the filter just doesn't work properly.
+
+00:02:24 Jamie L.: Mm-hmm. And when you say it doesn't work properly, what do you mean?
+
+00:02:28 Sarah M.: Like I'll set low sugar and then a recipe will come up that's clearly not low sugar. And I'm not a nutritionist so I can't always tell immediately, I have to look it up separately. It's just... it adds more work instead of less.
+
+00:02:42 Jamie L.: Yeah that's frustrating. Okay last thing from me — variety, is that something that comes up?
+
+00:02:48 Sarah M.: Oh god, yes. We had the same pasta three weeks in a row once because I just... I kept defaulting to the easy thing. And my kids were like, please, no more pasta. [laughs] So yeah, if an app could just know what we've made recently and not suggest it again, that would be... I mean that sounds basic but apparently no app does it well.
+
+00:03:06 Jamie L.: Totally. Okay I think that's super helpful, Sarah. Um—
+
+00:03:09 Sarah M.: Oh wait, one more thing. Like a pantry thing. Where I can put in what I already have and it builds the plan around that. I've seen it mentioned in apps but it's always too manual to keep updated. Like I'm not going to scan every item in my fridge.
+
+00:03:23 Jamie L.: Right, the upkeep burden is too high.
+
+00:03:25 Sarah M.: Exactly. If it could just... figure it out somehow. I don't know. Maybe that's too hard.
+
+00:03:30 Jamie L.: No that's really useful, thank you.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INTERVIEW 02
+Participant: James T. | Fitness-focused, single professional
+Date: March 5, 2025 | Duration: 31:47
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+00:00:11 Jamie L.: Cool, James, so um — you mentioned in the screener that you batch cook. Can you tell me more about what that looks like for you?
+
+00:00:19 James T.: Yeah so every Sunday I basically spend like two, two and a half hours cooking. I'll pick maybe two or three proteins, a couple of carbs, roast some vegetables, and then I just mix and match through the week. It's efficient but the planning side is still... it's a lot of manual work.
+
+00:00:37 Jamie L.: What's the manual work that's left?
+
+00:00:40 James T.: Macros, mainly. Like calculating the macros for each combination of foods I might eat — I do that in a spreadsheet. Which is embarrassing honestly but nothing else works as well.
+
+00:00:52 Jamie L.: [laughs] Hey, spreadsheets are underrated. Um, so if an app could do that calculation for you—
+
+00:00:58 James T.: I would pay for it immediately. Like if it could take my recipes, tell me exact macros per serving, and adjust quantities to hit my protein target — that would save me probably an hour every Sunday. Easily.
+
+00:01:10 Jamie L.: What's your protein target roughly?
+
+00:01:12 James T.: I want at least 30 grams per meal. Minimum. And — this is the thing — no app lets you filter recipes by protein per serving. It's just not a thing. You can filter by calories sometimes, but protein? No.
+
+00:01:25 Jamie L.: Huh. That's a gap.
+
+00:01:26 James T.: It's a huge gap. For anyone who's serious about fitness it's like... the most important number and apps just ignore it.
+
+00:01:33 Jamie L.: Okay. What about the accuracy of the nutrition data? Is that something you've run into?
+
+00:01:38 James T.: Oh, constantly. The recipe databases — a lot of them are user-submitted and the numbers are just wrong. Like I've caught recipes where the calorie count was off by 400 calories. 400. That's not a rounding error, that's someone just guessing.
+
+00:01:53 Jamie L.: Right, yeah.
+
+00:01:54 James T.: And when you're tracking seriously that's... that's actually a problem. Like I'm trying to be precise and I'm being fed garbage data.
+
+00:02:02 Jamie L.: Makes sense. Um, anything else that comes up? You cook just for yourself, right?
+
+00:02:07 James T.: Just me, yeah. So portion scaling is another one. I'll find a recipe that serves four and I want to cut it in half. The math is annoying, and apps almost never do it automatically. Like I'll hit the "2 servings" button and nothing changes.
+
+00:02:22 Jamie L.: The quantities just stay the same?
+
+00:02:24 James T.: The quantities stay the same, yeah. It's a broken feature. I've seen it in probably three different apps.
+
+00:02:30 Jamie L.: Okay that's — that's really consistent feedback actually, we've heard that from others. Um, what about discovery? Like finding new recipes?
+
+00:02:38 James T.: I like variety but it has to be high protein. So discovery is kind of useless if there's no protein filter. I'm not going to scroll through 200 pasta recipes to find the two that hit my macros.
+
+00:02:50 Jamie L.: Yeah that makes sense. Okay, I think we've got a lot of good stuff here James, thank you.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INTERVIEW 03
+Participant: Priya K. | Vegetarian household, three children
+Date: March 5, 2025 | Duration: 34:02
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+00:00:09 Jamie L.: Priya, um — you have three kids, right? So I imagine meal planning is... a whole thing.
+
+00:00:15 Priya K.: [laughs] That's one way to put it. Yeah it's — so we're vegetarian, all five of us, and my youngest has a tree nut allergy. So every week I'm basically trying to find meals that are interesting enough for adults, simple enough that the kids will actually eat them, and safe for my son. And that intersection is... smaller than you'd think.
+
+00:00:37 Jamie L.: Right. So the allergy piece — how do you manage that currently?
+
+00:00:42 Priya K.: Manually. I read every ingredient list myself. Every time. Which is — I mean it's exhausting, especially when you're trying to do it fast on a Sunday night. I've definitely had close calls where I almost missed something.
+
+00:00:56 Jamie L.: That sounds stressful.
+
+00:00:57 Priya K.: It is. And the apps I've tried — you can set one allergen filter, maybe. But I need to combine tree nuts with other things sometimes, and that's just not possible. It's like the allergy features are a checkbox that someone added rather than something that was actually designed for real people with real allergies.
+
+00:01:15 Jamie L.: Mm. And the vegetarian piece — are there enough options in the apps you've tried?
+
+00:01:21 Priya K.: No. [laughs] No, definitely not. It's like... maybe 20 percent of the content is vegetarian, and most of that is salads and soups. I need proper mains. Curries, dals, proper rice dishes, things that are filling. And the vegetarian filter just gives me the same 30 recipes over and over.
+
+00:01:40 Jamie L.: Yeah. And how do you discover new recipes now?
+
+00:01:44 Priya K.: Instagram mostly. YouTube. Which means I'm spending time I don't have scrolling for ideas. And then I have to manually add them to a plan which is just... there's no flow.
+
+00:01:55 Jamie L.: Do you use grocery delivery?
+
+00:01:57 Priya K.: Yes, Instacart mostly. And I would — honestly this is my number one request — I would love it if the app just sent my list to Instacart directly. Right now I copy it manually. Like literally typing it out. It takes 15 minutes every week.
+
+00:02:13 Jamie L.: Fifteen minutes just copying the list.
+
+00:02:15 Priya K.: Just copying. It's ridiculous. There has to be a better way.
+
+00:02:19 Jamie L.: Totally agree. Um — you mentioned the app learning your preferences. Is personalization something you've seen done well anywhere?
+
+00:02:27 Priya K.: No. I've rated recipes in apps — like thumbs up, thumbs down — and nothing changes. It suggests the same things. Or things that are similar to things I hated. It's like the feedback goes nowhere. And that's demoralizing because you put in the effort to rate things and then... nothing.
+
+00:02:46 Jamie L.: Yeah, it breaks the trust a bit.
+
+00:02:48 Priya K.: Completely. If an app actually learned what my family likes and changed over time — that's what would keep me using it. Not the features list, just that.
+
+00:02:57 Jamie L.: That's really helpful, Priya. Thank you.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INTERVIEW 04
+Participant: Derek R. | Student, budget-constrained
+Date: March 6, 2025 | Duration: 22:38
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+00:00:13 Jamie L.: Derek, you mentioned you're working with a pretty tight food budget. Can you tell me more about that?
+
+00:00:19 Derek R.: Yeah so I'm... I'm trying to keep it to like 40 bucks a week. Which is doable but it takes a lot of thought. And I want to eat healthy-ish but like, healthy food is expensive. So it's a constant trade-off.
+
+00:00:32 Jamie L.: And do any of the apps you've used help with the budget side?
+
+00:00:36 Derek R.: None of them. Like zero. No app I've tried even acknowledges that food costs money. You just pick recipes and it generates a list and you have no idea what it's going to cost until you're at checkout and you're like... oh. This is $80.
+
+00:00:51 Jamie L.: [laughs] Yeah.
+
+00:00:52 Derek R.: It's not funny in the moment. [laughs] Like I genuinely need to see the estimated cost before I commit to a plan. Even rough estimates would help. Like if I could see this plan is going to cost around $35 versus this one is $55, I can make an informed choice.
+
+00:01:08 Jamie L.: That makes total sense. What about the types of ingredients — are there things that come up as a barrier?
+
+00:01:15 Derek R.: Yeah, like fancy ingredients. The apps always have these recipes with like... tahini, or za'atar, or whatever. And I'm at Walmart, not Whole Foods. I can't find half this stuff. And even if I could it would blow my budget buying a specialty ingredient for one recipe.
+
+00:01:32 Jamie L.: Right. So ingredient accessibility matters.
+
+00:01:34 Derek R.: A lot. Like give me chicken thighs and frozen vegetables and rice and tell me what to do with that. That's what I need.
+
+00:01:42 Jamie L.: What about cooking skill level — how do you feel about where you are with cooking?
+
+00:01:47 Derek R.: I'm a beginner. Like pretty basic. And a lot of recipes assume you know stuff. "Fold in the egg whites" — I didn't know what that meant for the longest time. There was no explanation. I just... guessed. [laughs] Step by step instructions that don't assume I'm a trained chef would be huge.
+
+00:02:04 Jamie L.: Yeah for sure. And food waste — is that a thing for you?
+
+00:02:08 Derek R.: Big thing. I'll buy a bunch of spinach for one recipe and then it just goes bad. And that's money wasted which I can't afford. If the app planned meals that used the same ingredients across multiple recipes in the same week — like okay you bought spinach Monday, here's how to use it Wednesday and Friday too — that would be really smart. I haven't seen any app do that well.
+
+00:02:30 Jamie L.: That's a really interesting idea. Okay Derek, this has been super helpful, thank you.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INTERVIEW 05
+Participant: Linda C. | Empty nester, health-focused
+Date: March 7, 2025 | Duration: 29:51
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+00:00:10 Jamie L.: Linda, so you and your husband are cooking for just two people now?
+
+00:00:14 Linda C.: Yes, the kids moved out last year and honestly it's been an adjustment. Everything is for four to six people. Every recipe. And scaling down is — it should be simple but it's not. And then even if you get the quantities right the grocery amounts are still wrong. Like you need half an onion but you have to buy a whole one.
+
+00:00:33 Jamie L.: And is that a food waste issue too?
+
+00:00:36 Linda C.: Somewhat, yes. But mainly it's just... annoying. It's friction that adds up.
+
+00:00:41 Jamie L.: Mm-hmm. You mentioned in your screener that you're interested in the Mediterranean diet. Can you tell me about that?
+
+00:00:48 Linda C.: Yes, so we're both trying to eat in a more anti-inflammatory way. Mediterranean style. And I'd love an app where I could set that as a — like a dietary framework, not just avoid certain things, but actively follow a pattern. DASH diet, Mediterranean, whatever. And have the suggestions reflect that. Not just "no red meat" but actually thinking about the whole pattern of eating.
+
+00:01:12 Jamie L.: That's a different level of sophistication than just a filter.
+
+00:01:15 Linda C.: Exactly. It's not about exclusion, it's about... intention. And I haven't seen that anywhere.
+
+00:01:21 Jamie L.: What about time? Is cooking time a factor for you?
+
+00:01:25 Linda C.: On weekdays, absolutely. I want something under 30 minutes. But the time estimates in apps are — they're fiction. [laughs] Like I've had recipes marked as 20 minutes that took me 45 once I actually did the prep work. The prep time and cook time are often not both included.
+
+00:01:44 Jamie L.: Yeah, that's a trust issue.
+
+00:01:46 Linda C.: It is. And once an app lies to me about timing I kind of stop trusting the whole thing.
+
+00:01:51 Jamie L.: Do you use any grocery delivery or CSA boxes?
+
+00:01:55 Linda C.: I do a CSA box, yes. So every week I get this box of whatever's seasonal and I have no idea what I'm going to get. And I'd love to be able to input those vegetables and get recipes built around them. Rather than planning first and then being stuck with a squash I don't know what to do with.
+
+00:02:13 Jamie L.: The pantry-first approach.
+
+00:02:15 Linda C.: Yes. Which is actually how real cooks think, isn't it? You look at what you have and then decide.
+
+00:02:21 Jamie L.: Totally. Um — one more thing. Do you share recipes or plans with anyone?
+
+00:02:27 Linda C.: My friend group does a dinner rotation. And if I could share a plan, or even just a recipe, easily — send it to someone — that would be lovely. Right now I screenshot it and text the screenshot which is... not elegant. [laughs]
+
+00:02:41 Jamie L.: [laughs] That's very relatable. Okay Linda, thank you so much.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INTERVIEW 06
+Participant: Marcus W. | Keto diet, gym-goer
+Date: March 8, 2025 | Duration: 26:19
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+00:00:08 Jamie L.: Marcus, you've tried a lot of apps by the sounds of it.
+
+00:00:11 Marcus W.: Six. I've tried six meal planning apps. [laughs] And none of them properly support keto. Like none of them.
+
+00:00:19 Jamie L.: What does "properly support keto" mean to you?
+
+00:00:22 Marcus W.: Net carbs. That's the first thing. Every keto person tracks net carbs — total carbs minus fiber — but apps either don't offer it or they bury it. They show total carbs and that's useless for me. Like a recipe can show 30 grams total carbs but if 20 of that is fiber it's fine for keto. But I can't tell that from the app.
+
+00:00:44 Jamie L.: Okay so the tracking piece is broken.
+
+00:00:46 Marcus W.: And then the recipe library. Apps will have a "low carb" filter and then show me recipes with 25 grams of net carbs per serving. That's not low carb. That's definitely not keto. So either the filter logic is wrong or whoever built it doesn't understand the diet.
+
+00:01:02 Jamie L.: Yeah. What else?
+
+00:01:04 Marcus W.: Custom macro ratios. Like I have specific targets — 70 percent fat, 25 percent protein, 5 percent carbs. No app lets me set that granularly. They have preset "keto mode" which is some generic ratio that might not work for me specifically.
+
+00:01:19 Jamie L.: Got it. And variety — does that come up on keto?
+
+00:01:23 Marcus W.: Constantly. It gets boring fast. Eggs and chicken, eggs and chicken. And a lot of keto content feels like diet food, you know? Sad salads. I want real meals that just happen to be keto. There's a difference.
+
+00:01:37 Jamie L.: Is there a community element that matters to you? Like do you go online for ideas?
+
+00:01:43 Marcus W.: All the time. Reddit, Facebook groups. Those communities have way better recipe content than any app because it's real people actually doing the diet. If an app had a community recipe section — not corporate content but real user recipes — I'd use it a lot more.
+
+00:01:58 Jamie L.: Interesting. Um — eating out, does that come up?
+
+00:02:02 Marcus W.: Oh man. Yeah. Eating out on keto is a nightmare. You're basically interrogating the waiter about every dish. If an app could help me figure out what to order at a restaurant — like search by restaurant or scan a menu — that would be... I know that's a big ask but it would genuinely set an app apart from everything else out there.
+
+00:02:22 Jamie L.: That's a big one. Okay Marcus, that's super helpful.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INTERVIEW 07
+Participant: Aisha B. | Caregiver, cooking for elderly parent
+Date: March 10, 2025 | Duration: 33:05
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+00:00:12 Jamie L.: Aisha, can you tell me about your situation? You're cooking for your mom, right?
+
+00:00:16 Aisha B.: Yes, so my mom is 78. And she has — it's a lot. She's diabetic, she needs low sodium because of her blood pressure, and she has dental issues so soft foods only. And trying to find recipes that fit all three of those constraints at the same time is... I mean most apps can barely handle one.
+
+00:00:37 Jamie L.: How do you manage it currently?
+
+00:00:40 Aisha B.: I have a folder of bookmarked recipes that I've vetted manually over the years. And I basically rotate through those. It's not scalable. I can't easily add new things because I don't have a system for checking them against all her restrictions. So her diet is kind of... stuck.
+
+00:01:00 Jamie L.: And if an app could handle that for you?
+
+00:01:03 Aisha B.: I would pay a lot. I genuinely mean that. If I could input all her restrictions and trust that what came back was safe — properly checked, not just a filter that someone forgot to QA — that would be life-changing honestly.
+
+00:01:18 Jamie L.: What about the nutrition data accuracy? You mentioned sodium specifically.
+
+00:01:23 Aisha B.: Sodium is often missing completely. Or it's marked as zero which I don't believe. And glycemic index is almost never there. For someone managing diabetes properly, approximations aren't good enough. I need to be able to trust the numbers.
+
+00:01:38 Jamie L.: Yeah, the medical use case is a different bar.
+
+00:01:41 Aisha B.: Completely different bar. And I don't think most apps are built with that in mind. They're built for people who want to lose 5 pounds, not people managing actual medical conditions.
+
+00:01:51 Jamie L.: Do you batch cook for her?
+
+00:01:53 Aisha B.: Yes, weekends. I freeze portions. And actually — something nobody talks about — which dishes freeze well? What containers work? How long can something stay frozen safely? That context is never in any app. I had to learn all that from YouTube.
+
+00:02:09 Jamie L.: That's a really specific gap. Okay — one more thing. What's the interface like for you? Is the UI something that comes up?
+
+00:02:18 Aisha B.: It's overwhelming. Most apps are too busy. Too many features at once. I'm not very tech-savvy so I want something really simple. Big text, clear steps. My mom actually tries to use the app herself sometimes and... she can't. It's not designed for that age group at all.
+
+00:02:35 Jamie L.: That's great feedback. Okay Aisha, thank you so much.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INTERVIEW 08
+Participant: Tom L. | Meal kit subscriber considering switching
+Date: March 11, 2025 | Duration: 27:44
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+00:00:09 Jamie L.: Tom, you're currently using HelloFresh. What made you open to exploring something different?
+
+00:00:15 Tom L.: Cost, mainly. It's like $12 a serving. For two people that adds up fast. I feel like I'm paying a huge premium for the convenience and the planning, and I wonder if I could get most of that value from an app for a fraction of the price.
+
+00:00:30 Jamie L.: What do you love about HelloFresh that you'd want to keep?
+
+00:00:33 Tom L.: The zero friction. Like I open the box, everything is portioned, the instructions are step by step with photos, the recipes are interesting — things I wouldn't pick myself. The planning is done for me. I just cook. That's it.
+
+00:00:48 Jamie L.: And what's the bar for an app to replicate that?
+
+00:00:52 Tom L.: It has to be equally frictionless. Pick my meals, get a perfectly organized grocery list, cook. No extra decisions. The apps I've tried still make me work too hard. They present me with 500 recipes and say "pick five." HelloFresh shows me four options and I choose two. That's the right amount of choice.
+
+00:01:12 Jamie L.: So decision fatigue is a real thing.
+
+00:01:14 Tom L.: Huge. I want the app to make a suggestion and ask me to approve it, not make me build from scratch every week.
+
+00:01:21 Jamie L.: What about waste? You mentioned that HelloFresh pre-portions everything.
+
+00:01:26 Tom L.: That's the other big thing. With meal kits I only get exactly what I need. If I start buying groceries I'm going to end up with half a can of coconut milk or whatever, and it goes bad. Waste is something I care about, partly environmental and partly just... money. An app that was smart about minimizing waste across the week — using the same ingredients in multiple meals — would go a long way.
+
+00:01:49 Jamie L.: And discovery — you mentioned recipes you wouldn't pick yourself. Is that important?
+
+00:01:55 Tom L.: Really important. I want to be surprised. Suggest things I'd never choose but would enjoy, based on what I've liked before. Like how Netflix works. You know? I don't browse Netflix and pick movies, Netflix picks for me and I say yes or no. That's what I want from a food app and I haven't seen it done.
+
+00:02:15 Jamie L.: That's a great analogy. Anything else before we wrap up?
+
+00:02:19 Tom L.: Just — make it feel premium without the premium price. The HelloFresh experience feels considered. The apps feel like they were built by engineers, not... people who actually cook. That sounds harsh but—
+
+00:02:33 Jamie L.: No, that's honest and really useful.
+
+00:02:35 Tom L.: Yeah. I want it to feel like someone thought about the whole experience, not just the feature list.
+
+00:02:40 Jamie L.: Perfect. Tom, thank you so much, this was great.
+
+============================================================
+END OF TRANSCRIPTS — 8 interviews | Transcribed by Otter.ai
+============================================================

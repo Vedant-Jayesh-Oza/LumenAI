@@ -1,0 +1,31 @@
+id,source_type,user_id_ref,text,sentiment,severity,nps_score,nps_category
+NPS-001,nps,U81,"The grocery list duplication issue is the only thing stopping me from recommending this. Fix that and I'd give it a 10.",negative,high,7,passive
+NPS-002,nps,U82,"I recommend it to everyone. It has genuinely changed how I cook. The weekly planning is effortless now.",positive,low,10,promoter
+NPS-003,nps,U83,"Too many bugs. Crashes, lost data, slow. Concept is great but execution needs a lot of work before I'd recommend it.",negative,high,3,detractor
+NPS-004,nps,U84,"It's fine. Does the basics. Nothing that makes me want to tell friends about it specifically.",neutral,low,6,detractor
+NPS-005,nps,U85,"I would recommend it but only to non-vegetarians. The vegetarian options are too limited for me to suggest it to my friends.",negative,medium,6,detractor
+NPS-006,nps,U86,"The macro tracking is best-in-class for a meal planning app. Recommending to my whole gym crew.",positive,low,9,promoter
+NPS-007,nps,U87,"Won't recommend until there's offline support. Losing my grocery list in the store is embarrassing and frustrating.",negative,high,4,detractor
+NPS-008,nps,U88,"Already recommended to 3 friends! The automated weekly plan generation saves me so much mental energy.",positive,low,10,promoter
+NPS-009,nps,U89,"Needs Instacart integration badly. That alone would flip this from a 6 to a 9 for me.",negative,medium,6,detractor
+NPS-010,nps,U90,"Really good but the recipe photos are misleading sometimes. Minor issue but it erodes trust.",negative,low,7,passive
+NPS-011,nps,U91,"Would not recommend. Lost weeks of meal plans with no backup or restore option. This is basic data management.",negative,high,1,detractor
+NPS-012,nps,U92,"I tell everyone about this app. Meal prep used to take me 2 hours of planning. Now it takes 10 minutes.",positive,low,10,promoter
+NPS-013,nps,U93,"Good concept but the keto support is broken without net carbs. Until that's fixed I'm giving a 4.",negative,high,4,detractor
+NPS-014,nps,U94,"Decent app. Would benefit from better recipe search and filters. Right now it's a bit hard to find what I want.",negative,medium,6,detractor
+NPS-015,nps,U95,"Very happy overall. The personalization improves over time and now my suggestions are nearly perfect.",positive,low,9,promoter
+NPS-016,nps,U96,"Cannot recommend to anyone managing medical dietary needs. The nutrition data is not reliable enough.",negative,high,2,detractor
+NPS-017,nps,U97,"7/10. Love the core product. Would be higher with budget tracking and grocery store integration.",negative,medium,7,passive
+NPS-018,nps,U98,"I've been recommending it to everyone in my weight loss group. The calorie and meal tracking combination is unique.",positive,low,9,promoter
+NPS-019,nps,U99,"The allergen filtering is dangerous. It let recipes with my allergen through. I only caught it because I read the ingredients myself.",negative,high,1,detractor
+NPS-020,nps,U100,"Nice UI but missing family sharing. Until we can share a plan my partner and I will keep using a shared Google Doc instead.",negative,medium,5,detractor
+NPS-021,nps,U101,"I'd rate higher but the prep time estimates are always wrong. It makes me late for things when I trust the app's timing.",negative,medium,6,detractor
+NPS-022,nps,U102,"Excellent for beginners. I've been cooking for 3 months now and this app made it approachable. 10/10.",positive,low,10,promoter
+NPS-023,nps,U103,"Neutral for now. I need to see the pantry inventory feature added before I'd actively recommend it.",neutral,medium,6,detractor
+NPS-024,nps,U104,"7/10 — great start but the app is slow on my phone and that friction adds up over time.",negative,medium,7,passive
+NPS-025,nps,U105,"I don't recommend it because the recipe variety for my dietary needs (South Asian vegetarian) is very poor.",negative,medium,4,detractor
+NPS-026,nps,U106,"Strong 9. The only thing missing is MyFitnessPal sync. If that's added, instant 10.",positive,medium,9,promoter
+NPS-027,nps,U107,"Not recommending until offline mode works. This is a grocery list app — it needs to work at the grocery store.",negative,high,3,detractor
+NPS-028,nps,U108,"Perfect app for my needs. I'm a fitness coach and recommend it to all my clients for macro-aligned meal planning.",positive,low,10,promoter
+NPS-029,nps,U109,"The food waste problem is real and this app makes it worse. No pantry awareness means I keep buying things I have.",negative,medium,5,detractor
+NPS-030,nps,U110,"Happy to recommend. The batch cooking recipes alone are worth the subscription. Sunday meal prep has never been smoother.",positive,low,9,promoter
