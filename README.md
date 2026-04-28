@@ -12,7 +12,17 @@ The painful part isn't the writing. It's the **loss of the thread**: by the time
 
 ---
 ## Video 
-[![Demo](./assets/LumenAI.jpeg)](https://youtu.be/XYkTkJLtuyY)
+<p align="center">
+  <a href="https://youtu.be/XYkTkJLtuyY">
+    <img src="https://github.com/user-attachments/assets/4b82ec75-c8af-40a4-a31e-81be2d0264ea" 
+         alt="LumenAI Demo" 
+         width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <b>▶️ Click the image to watch the demo</b>
+</p>
 ---
 ## What It Does
 
