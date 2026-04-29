@@ -24,6 +24,8 @@ The painful part isn't the writing. It's the **loss of the thread**: by the time
   <b>▶️ Click the image to watch the demo</b>
 </p>
 ---
+
+
 ## What It Does
 
 Lumen is an AI-native product discovery app. A PM signs in, sets up their product once, creates a project and sprint, then walks through one continuous flow:
